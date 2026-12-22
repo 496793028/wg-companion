@@ -1,0 +1,3 @@
+WireGuard for Windows (https://www.wireguard.com/) — wireguard.exe / wg.exe
+License: GPLv2 — https://git.zx2c4.com/wireguard-windows/about/
+Bundled unmodified from the official Windows client installation.
